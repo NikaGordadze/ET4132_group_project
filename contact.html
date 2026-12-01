@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - PetWorld</title>
+  <!-- shared css file used by all pages -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navigation menu (same on every page) -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.php">Products</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+
+    <!-- shop contact details -->
+    <section>
+      <h2>Get in touch</h2>
+      <p>Email: info@petworld.ie</p>
+      <p>Phone: 061 000 000</p>
+      <p>Address: 1 Main Street, Limerick</p>
+      <p>Opening hours: Mon - Sat, 9am - 6pm</p>
+    </section>
+
+    <!-- contact form -->
+    <section>
+      <h2>Send us a message</h2>
+      <form onsubmit="alert('Thank you! We will reply soon.'); return false;">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>PetWorld - making pet shopping simple.</p>
+  </footer>
+
+</body>
+</html>
