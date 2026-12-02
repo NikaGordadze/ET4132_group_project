@@ -1,0 +1,256 @@
+/* Main page style: cream background, dark text */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6e3; /* Light cream color */ 
+    color: #333333;
+    
+}
+
+/* All headings use brown colour */
+h1, h2, h3 {
+    color: #6b4f3a;             
+}
+
+/* Space around every section */
+section {
+    padding: 50px 20px;
+}
+
+/* ===== Header ===== */
+.header {
+    background-color: #8fbc8f;   /* light green */
+    padding: 15px 0; /* Small space at top and bottom */
+}
+
+/* Container: centre content and keep it in one row */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px; /* Small space on sides */
+    display: flex;  /* This puts items in one row */
+    align-items: center;   /* Center them vertically */
+	justify-content: space-between; /* This pushes button to the right side */
+}
+
+/* Logo text. It's white and a bit bigger than normal text. */
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+/* Navigation links: white, no underline */
+.navbar a {
+    color: #ffffff;  /* White text on green background */
+    text-decoration: none;  /* Remove the underline */
+    margin: 0 12px;   /* Space between each link */
+    font-weight: bold; /* Make text thicker */
+}
+
+/* Underline link on hover */
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Button ===== */
+/* One button style used in header, categories and shop section */
+.btn {
+    display: inline-block;
+    background-color: #6b4f3a;  /* brown color */
+    color: #ffffff;         /* White text */
+    padding: 10px 20px;    /* Space inside the button */
+    border-radius: 20px;   /* rounded corners */
+    text-decoration: none; /* No line under the text */
+    font-weight: bold;
+}
+
+/* Darker brown when mouse is over the button */
+.btn:hover {
+    background-color: #5a4030;
+}
+
+/* ===== About section ===== */
+/* Put image and text next to each other with flexbox */
+#about {
+    display: flex;
+    gap: 40px;   /* Space between image and text */
+    align-items: center; /* Center them vertically */
+    max-width: 1100px;
+    margin: 0 auto; 	
+}
+
+/* The image will be full width, but not bigger than 450px */
+.about-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;  /* Slightly round the corners */
+}
+
+/* Text block takes the rest of the space */
+.about-text {
+    min-width: 280px; /* Don't let it be too narrow */
+	flex: 1;  /* flex: 1 means this text block will take all the rest of the space */
+}
+
+/* Space under the main heading */
+.about-text h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Small space under each paragraph */
+.about-text p {
+    margin-bottom: 12px;
+}
+
+/* ===== Mission section ===== */
+/* White background to separate it from cream sections */
+#mission {
+    background-color: #ffffff;
+    text-align: center;   /* Text in the middle */
+}
+
+/* Limit the width so text is easy to read */
+.mission-text {
+    max-width: 700px;
+    margin: 0 auto;             
+}
+
+/* Space under the title */
+#mission h2 {
+    margin-bottom: 15px;
+}
+
+/* ===== Why Choose Us ===== */
+#reasons {
+    text-align: center;
+}
+
+#reasons h2 {
+    margin-bottom: 30px;  /* Space between title and cards */
+}
+
+/* Cards in one row, */
+.reason-container {
+    display: flex;
+	flex-wrap:wrap;  /* Allow cards to move down */
+	justify-content:center; /* Center cards in the middle */
+    gap: 20px;     /* Space between cards */
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* One card: white background, solid green border */
+.reason-card {
+    background-color: #ffffff;
+    border: 2px solid #8fbc8f;  /* Green border, 2px thick */
+    border-radius: 12px;     /* Rounded corners */
+    padding: 20px;  /* Space inside the card */
+    width: 230px; /* Same width for every card */
+    text-align: center;
+}
+
+/* Small icon inside the card */
+.reason-card img {
+    width: 120px;  /* Icon width */
+    height: 110px;  /* Icon height */
+    margin-bottom: 10px; /* Space under the image */
+}
+
+/* Space under the small title inside card */
+.reason-card h3 {
+    margin-bottom: 8px;
+}
+
+/* Text inside cards is a bit smaller than main text */
+.reason-card p {
+    font-size: 14px;
+}
+
+/* ===== Categories ===== */
+#categories {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+#categories h2 {
+    margin-bottom: 30px;
+}
+
+/* Container for category cards.
+   30px at bottom gives space for the View Products button. */
+.categories-container {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto 30px;  	/* space under cards for the button */
+	justify-content: center;
+	gap: 20px;
+	flex-wrap:wrap;
+}
+
+/* Cards here have cream background*/
+.category-card {
+    background-color: #fdf6e3;   /* cream */
+    border-radius: 12px;
+    padding: 20px;
+    width: 230px;
+}
+
+/* Category image fills the card width */
+.category-card img {
+    width: 100%;
+    height: 140px; /* Fixed height for all pictures */
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Space under the title */
+.category-card h3 {
+    margin-bottom: 8px;
+}
+
+/* ===== Ready to Shop ===== */
+/* Green background to make this section stand out */
+#shop {
+    background-color: #8fbc8f;
+    color: #ffffff;
+    text-align: center;
+}
+
+.shop-container h2 {
+    color: #ffffff;              /* white on green */
+    margin-bottom: 10px;
+}
+
+.shop-container .btn {
+    margin-top: 20px;            /* space between text and button */
+}
+
+/* ===== Footer ===== */
+.footer {
+    background-color: #6b4f3a; /* Brown background */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h3 {
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+/* Space between text and links in the footer */
+.footer-links {
+    margin-top: 15px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px; /* Space between footer links */
+}
+
+/* Underline when mouse is over the link */
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
