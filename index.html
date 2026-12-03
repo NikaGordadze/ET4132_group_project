@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Home | PetWorld</title>
+	<link rel="stylesheet" href="StyleSheet.css">
+	<style>
+		#hero {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 40px;
+			align-items: center;
+			max-width: 1100px;
+			margin: 0 auto;
+		}
+		.hero-image { flex: 1; min-width: 280px; }
+		.hero-image img { width: 100%; max-width: 480px; border-radius: 15px; }
+		.hero-text { flex: 1; min-width: 280px; }
+		.hero-text h1 { font-size: 36px; margin-bottom: 15px; }
+		.hero-text p { margin-bottom: 20px; line-height: 1.5; }
+		.category-card a { text-decoration: none; color: inherit; display: block; }
+		.category-card:hover { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); }
+	</style>
+</head>
+<body>
+<!-- ===== HEADER ===== -->
+	<header class="header">
+		<div class="container">
+			<h2 class="logo">PetWorld</h2>
+			<nav class="navbar">
+				<a href="index.html">Home</a>
+				<a href="about.html">About Us</a>
+				<a href="products.php">Products</a>
+				<a href="contact.html">Contact</a>
+			</nav>
+			<a href="products.php" class="btn">Shop Now</a>
+		</div>
+	</header>
+
+<!-- ===== HERO ===== -->
+	<section id="hero">
+		<div class="hero-text">
+			<h1>Everything your pet needs, in one place</h1>
+			<p>
+				PetWorld is a small online shop with clear prices and honest products.
+				Browse food, toys, accessories and healthcare items for dogs, cats, fish, birds and more.
+			</p>
+			<a href="products.php" class="btn">Browse Products</a>
+		</div>
+		<div class="hero-image">
+			<img src="DogsAndCats.jpg" alt="Dogs and cats">
+		</div>
+	</section>
+
+<!-- ===== CATEGORIES ===== -->
+	<section id="categories">
+		<h2>Shop by Category</h2>
+		<div class="categories-container">
+			<div class="category-card">
+				<a href="products.php?category=1">
+					<img src="PetFood.jpg" alt="Pet food">
+					<h3>Food</h3>
+					<p>Dry and wet food for your pets.</p>
+				</a>
+			</div>
+			<div class="category-card">
+				<a href="products.php?category=2">
+					<img src="Toys.jpg" alt="Pet toys">
+					<h3>Toys</h3>
+					<p>Toys for daily play.</p>
+				</a>
+			</div>
+			<div class="category-card">
+				<a href="products.php?category=3">
+					<img src="PetAccessories.webp" alt="Pet accessories">
+					<h3>Accessories</h3>
+					<p>Bowls, beds, carriers and more.</p>
+				</a>
+			</div>
+			<div class="category-card">
+				<a href="products.php?category=4">
+					<img src="PetHealthcare.webp" alt="Pet healthcare">
+					<h3>Healthcare</h3>
+					<p>Basic care products.</p>
+				</a>
+			</div>
+		</div>
+		<a href="products.php" class="btn">View All Products</a>
+	</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+	<section id="reasons">
+		<h2>Why PetWorld?</h2>
+		<div class="reason-container">
+			<div class="reason-card">
+				<img src="PetProducts.webp" alt="Pet products">
+				<h3>Checked Products</h3>
+				<p>We only list items we would give to our own pets.</p>
+			</div>
+			<div class="reason-card">
+				<img src="PetCare.webp" alt="Pet care">
+				<h3>Honest Prices</h3>
+				<p>The price on the card is the final price.</p>
+			</div>
+			<div class="reason-card">
+				<img src="PetSupplies.webp" alt="Pet supplies">
+				<h3>Easy to Search</h3>
+				<p>Find products by name or category in seconds.</p>
+			</div>
+		</div>
+	</section>
+
+<!-- ===== SHOP BANNER ===== -->
+	<section id="shop">
+		<div class="shop-container">
+			<h2>Ready to Shop?</h2>
+			<p>Take a look at our catalogue.</p>
+			<a href="products.php" class="btn">Shop Now</a>
+		</div>
+	</section>
+
+<!-- ===== FOOTER ===== -->
+	<footer class="footer">
+		<div class="footer-text">
+			<h3>PetWorld</h3>
+			<p>A small shop with clear prices and honest products.</p>
+			<div class="footer-links">
+				<a href="index.html">Home</a>
+				<a href="about.html">About Us</a>
+				<a href="products.php">Products</a>
+				<a href="contact.html">Contact</a>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>
